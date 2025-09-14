@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Feyenoord - Site Oficial dos Torcedores</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #111;
+      color: #fff;
+    }
+    header {
+      background-color: #a80000;
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+    }
+    header img {
+      height: 50px;
+    }
+    nav a {
+      color: white;
+      margin: 0 10px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+    nav a:hover {
+      text-decoration: underline;
+    }
+    .content {
+      padding: 20px;
+    }
+    .card-container {
+      display: flex;
+      overflow-x: auto;
+      gap: 15px;
+    }
+    .card {
+      flex: 0 0 auto;
+      background: #222;
+      border: 1px solid #444;
+      padding: 15px;
+      border-radius: 8px;
+      min-width: 200px;
+    }
+  </style>
+</head>
+<body>
+  <header>
+    <img id="club-badge" src="escudo.png" alt="Escudo Feyenoord">
+    <nav>
+      <a href="#">Notícias do Clube</a>
+      <a href="#">Calendário/Resultado</a>
+      <a href="#">Elenco</a>
+      <a href="#">Galeria de Títulos</a>
+      <a href="#">Ídolos</a>
+      <a href="#">História</a>
+      <a href="#">Transferências</a>
+    </nav>
+  </header>
+  <div class="content">
+    <h2>Últimas Notícias</h2>
+    <div class="card-container">
+      <div class="card">Notícia 1</div>
+      <div class="card">Notícia 2</div>
+      <div class="card">Notícia 3</div>
+    </div>
+    <h2>Resultados & Próximos Jogos</h2>
+    <div class="card-container">
+      <div class="card">Feyenoord 2-1 Ajax</div>
+      <div class="card">PSV x Feyenoord - 15/09</div>
+    </div>
+    <h2>Recomendações</h2>
+    <div class="card-container">
+      <div class="card">História</div>
+      <div class="card">Elenco</div>
+      <div class="card">Ídolos</div>
+    </div>
+  </div>
+</body>
+</html>
